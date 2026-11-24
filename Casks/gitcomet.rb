@@ -1,15 +1,15 @@
 cask "gitcomet" do
-  version "0.3.4"
+  version "0.3.5"
   arch arm: "arm64", intel: "x86_64"
   os macos: "macos", linux: "linux"
 
   on_macos do
     on_arm do
-      sha256 "02d70829152703df4fb696418e2e31b1b7f62d064762e232e0f05db3e7c9334a"
+      sha256 "f9a09aa43f6305f351bdab2f7bb5ed9a3a29c6781c40a42b72b0aaad11e38488"
     end
 
     on_intel do
-      sha256 "fce37391a931804f9384cd25e88f2147c2984535bf354c77062d90fe4e6954df"
+      sha256 "dc37b3f78547bec88e4f5d7bbe131e9f41817e372083352f3f3f5e20c3035f62"
     end
 
     url "https://github.com/Auto-Explore/GitComet/releases/download/v#{version}/gitcomet-v#{version}-macos-#{arch}.dmg"
@@ -21,11 +21,11 @@ cask "gitcomet" do
 
   on_linux do
     on_arm do
-      sha256 "b65e2763f735e5a1cad3681b839542bf0b8e2d3363f20641b7c4137f9c6fe0c2"
+      sha256 "cdcf540b909665b9a14a8d44e880b5be37cdaec4f6340d301eb6098ee575f1b9"
     end
 
     on_intel do
-      sha256 "305f4738867cc264fd3c36edbf904940210facd93aa8ad3407db07134dbb7fd2"
+      sha256 "eb94621d3179af452468a65885f983ffc60b5ef7524ba2641687ad9c03475644"
     end
 
     url "https://github.com/Auto-Explore/GitComet/releases/download/v#{version}/gitcomet-v#{version}-linux-#{arch}.AppImage"
